@@ -15,20 +15,6 @@ Text by typing on keyboard is an added convenience.  User is able to dictate pos
 With every Blooprint.xyz account comes options to share work publicly, or keep work private. There are levels of privacy.  Shared work (open-sourced) is displayed to individuals with access to Blooprint.xyz accounts on the internet.  Designer works with Blooprint.xyz software with the data collecting hardware.  This data collected is then stored for redisplay on either another blooprint station, or on a basic internet browser with user's ability to comment endlessly on blooprints shared publicly.
 ____________________________________________________________________________
 
-WEBSITE: 
-
-Free account giving indirect users accessibility to shared designer blooprints.  Platform gives this website user freedom to read designer details, whether it be in the Blooped image or in the Blipped text and cultivate argument among a participating community of users.  These indeirect users are the 'interns' – they are not owners of the work they're involved with, although they are covered under Creative Commons licensing with whatever website posts they submit.  This substantiates the open-sourced atmosphere Blooprint is pursuing at its core.  All parties discussing further development of blooprint designs through the website are kept under the CC license.  Blooprint is aiming for true authoritarian parties of whatever new design topics/projects to be persuaded to obtain the hardware required to have their own Designer workspace with Blooprint.xyz software so they can directly contribute to blooprint designs (and its software development) that would have been restricted by only using the website.  Basically, indirect users can only hack at blooprint designs by commenting, whereas direct users are able to hack as well as create [new] content.
-____________________________________________________________________________
-
-MONETIZATION:
-
-I’m open sourcing Blooprint.xyz as a way for the world to freely adapt this new phenomenon to its current work operations/methods.  Monetization can happen in any number of ways.
-
-Most important - End-users have intellectual property security as part of the Blooprint.xyz system.
-
-I’d rather the world flourish with this new technology and have it profit from how it best serves itself, than aim to siphon off 'likes' to sell to advertisers, and leave the world in an even bigger hole.
-____________________________________________________________________________
-
 New development teams, start your engines!  University is the perfect test market for the entire Blooprint.xyz  project...from development to testing its functionality in society.
 
 
