@@ -15,25 +15,6 @@ Text by typing on keyboard is an added convenience.  User is able to dictate pos
 With every Blooprint.xyz account comes options to share work publicly, or keep work private. There are levels of privacy.  Shared work (open-sourced) is displayed to individuals with access to Blooprint.xyz accounts on the internet.  Designer works with Blooprint.xyz software with the data collecting hardware.  This data collected is then stored for redisplay on either another blooprint station, or on a basic internet browser with user's ability to comment endlessly on blooprints shared publicly.
 ____________________________________________________________________________
 
-GOALS:
-
-To offer a new platform for engineering communication documentation.
-
-To set standard execution of freely accessible public education.
-
-To significantly drive down the cost of education.
-
-To set the standard of intellectual collaboration methods.
-
-To enable open source collaboration across all industry – not just computer software collaboration.
-
-To employ 1,000,000,000 people.  Of course this won't be through Blooprint, LLC, but through whatever organizations that end up using Blooprint as a tool for team members to be relied upon to use and address new operations
-
-To create a seamless way to incorporate different types of businesses together.  We want global interaction -> it's not like there's different types of hand-drawing.
-
-To rid the internet and economy of a 'like-based' value system -> see Douglas Rushkoff -> https://www.youtube.com/watch?v=6_n1Dro0Uec
-____________________________________________________________________________
-
 BLOOPRINT.XYZ (ALPHA STAGE) MODEL 1 DEVELOPED WITH: 
 
 HARDWARE COST: ROUGH MAX ~ $2000
