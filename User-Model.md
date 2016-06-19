@@ -1,5 +1,3 @@
-BLOOPRINT USER MODEL: 
-
 There are 2 types of users: (1) DIRECT USER operating Blooprint.xyz software at data collection point. (2) INDIRECT USER operating website
 
 DIRECT USER -> designer position 
