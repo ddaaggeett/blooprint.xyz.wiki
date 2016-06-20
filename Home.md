@@ -1,4 +1,4 @@
-You're probably wondering - "can't we already do that with our smartphones?"  Well, sure - but the cost of every smartphone is a lot of money just to be able to access this technology.  What if all you had to do to access this technology was buy a marker?  Hello, next-century public libraries!
+You're probably wondering - "can't we already do that with our smartphones?"  Well, sure - but the cost of every smart[device] is a lot of money just to be able to access a standard documentation system.  What if all you had to do to access this technology was buy a marker?  Hello, next-century public libraries!
 
 A single blooprint is an editable document containing hand-drawn detail (BLOOPS) with supportive text (BLIPS).
 
