@@ -1,4 +1,4 @@
-To offer a new platform for engineering communication documentation.
+To offer a new platform for living design documentation.
 
 To set standard execution of freely accessible public education.
 
