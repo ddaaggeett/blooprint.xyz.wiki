@@ -1,0 +1,3 @@
+The back end Java code is ready for use and works at its core level.  Input imaging works flawlessly with the software to spit out the proper output on the whiteboard, but of course we're continuously looking for Java developers to grab the code by the horns and hack, hack, hack!!!
+
+We're currently working to use this core software as a back-end engine to a web application through our [main website](www.blooprint.xyz).  It would be best to display a full-screened web browser upon the whiteboard when in use.  It makes much more sense than using a standalone software package
