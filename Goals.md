@@ -2,7 +2,7 @@ To offer a new platform for living design documentation.
 
 To set standard execution of freely accessible public education.
 
-To significantly drive down the cost of education.
+To significantly drive down the cost of education and to reformat national budget requirements.
 
 To set the standard of intellectual collaboration methods.
 
