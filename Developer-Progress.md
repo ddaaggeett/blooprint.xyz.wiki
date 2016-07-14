@@ -4,4 +4,4 @@ We're currently working to use this core software as a back-end engine to a web 
 
 Java developers, please dig into the existing code faster, better, stronger!
 
-Web developers, please contact me for direction to proper web implementation! - dave@blooprint.xyz
+Web developers, please contact me for direction to proper web implementation!  It looks like we'll be taking the Node.JS route - dave@blooprint.xyz
