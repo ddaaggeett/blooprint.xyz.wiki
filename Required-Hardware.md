@@ -1,17 +1,17 @@
-BLOOPRINT.XYZ (ALPHA STAGE) MODEL 1 DEVELOPED WITH:
+#whiteboard - camera - projector
 
-HARDWARE COST: ROUGH MAX ~ $2000
+ - **whiteboard** - some basic anti-glare surface
+ - **camera** - we're using a 12MP Android Camera with ADB control
+ - **projector** - make sure it's at least equal to the camera resolution
 
-COMPUTER: 64 BIT AMD 8 GB RAM JDK 7
+##Projector lamp shutter
 
-PROJECTOR: ASPECT RATIO = 4:3 (PREFERRABLY 16:9-1080p)
+Purpose: instantaneous lamp toggle/reverse flash on whiteboard for camera capture to eliminate whiteboard reflection
 
-CAMERA: android debug bridge - ADB with camera capture Camera capture to match aspect ratio of projector
+ - **desired product** - internal electrical control of lamp ballast in the projector. Lamp should be LED
+ - **intermediate** (optional) - Raspberry Pi for stepper motor flap automation
+ - **current** - cardboard light-blocking flap with pull string
 
-PROJECTOR LIGHT SHUTTER (reverse flash for minimal glare):
+##Assembly
 
-CURRENT: cardboard light-blocking flap – string pull || SHORT TERM GOAL: Raspberry Pi for stepper motor flap automation || LONG-TERM GOAL: substitute R-Pi component with internal electrical control of lamp ballast in the projector. lamp should be LED. Purpose: instantaneous lamp toggle/reverse flash on whiteboard for camera capture to eliminate whiteboard reflection
-
-WHITEBOARD: 2x3ft anti-glare surface
-
-ASSEMBLY: Whiteboard on tabletop face upward. Project image on whiteboard from above estimated 3ft from whiteboard surface. Recommend surround/back-lighting for whiteboard visibility for capture. Of course, assembly orientation is preferential. This project started with literal blueprinting in mind, so the face-up orientation is to cater to traditional engineering teams. Camera and projector remain untouched by user at all times.
+Whiteboard on tabletop face upward. Project image on whiteboard from above estimated 3ft from whiteboard surface. Recommend surround/back-lighting for whiteboard visibility for capture. Of course, assembly orientation is preferential. This project started with literal blueprinting in mind, so the face-up orientation is to cater to traditional engineering teams. Camera and projector remain untouched by user at all times.

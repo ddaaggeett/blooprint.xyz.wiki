@@ -1,3 +1,11 @@
+Blooprint is the means for the common person to have a public access point to a distributed version control system.
+
+The Blooprint API is the world's most cost-effective content generation platform for a global web of live handwriting.
+
+Simply, it gives the user a whiteboard design space with autosave and instantaneous editablility of hand-drawn work.
+
+In order to build a version control system for freehand design, we need a way to archive individual changes made to these designs every step of the way.  The Blooprint API gives us just that.  Every update made to freehand design, whether is be addition of deletion, the API enables us to track these changes and maintain a project.
+
 You're probably wondering - "can't we already do that with our smartphones?"  Well, sure - but the cost of every smart[device] is a lot of money just to be able to access a standard documentation system.  What if all you had to do to access this technology was buy a marker?  Hello, next-century public libraries!
 
 A single blooprint is an editable document containing hand-drawn detail (BLOOPS) with supportive text (BLIPS).
