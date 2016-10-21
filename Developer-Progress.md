@@ -8,7 +8,7 @@ The Blooprint-API is in [production](https://github.com/ddaaggeett/blooprint-api
 
 ##Java seemed to be the right fit
 
-**one** - because it's open source - **two** - because Java can literally do everything you'd need a computer to do - **three** - because I was using Java while barely passing Java intro to OOP for the MS program at [RIT](https://www.rit.edu/), but ended up learning enough of it to run the [stretch algorithm](https://github.com/ddaaggeett/blooprint-api/wiki/Dev-Docs) for the API.
+**one** - because it's open source - **two** - because Java can literally do everything you'd need a computer to do - **three** - because I was using Java while barely passing Java intro to OOP for the MS program at [RIT](https://www.rit.edu/), but ended up learning enough of it to run the [stretch algorithm](https://github.com/ddaaggeett/blooprint-api/wiki/Blooprint-API-Documentation) for the API.
 
 ###Some history
 

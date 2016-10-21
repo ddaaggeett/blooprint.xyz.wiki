@@ -2,6 +2,8 @@
 
 ####Welcome to a ballsy attempt to reformat a low level form of interaction we have with one another.
 
+####[Here's a useful 20 minute video](https://www.youtube.com/watch?v=CEN4XNth61o)
+
 ####Your best bet to understand anything about this project is by clicking around all the links in all the descriptions.  This page is nothing but a formality.
 
 Blooprint started to use an alternative route of communucation about structural engineering hand-sketch design and calculation work between the project owner and the hired contractors to become a part of the operation.
