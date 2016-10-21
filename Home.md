@@ -2,19 +2,15 @@
 
 ####Welcome to a ballsy attempt to reformat a low level form of interaction we have with one another.
 
+####Your best bet to understand anything about this project is by clicking around all the links in all the descriptions.  This page is nothing but a formality.
+
 Blooprint started to use an alternative route of communucation about structural engineering hand-sketch design and calculation work between the project owner and the hired contractors to become a part of the operation.
 
 ##You draw, then stamp your work.
 
-Your stamp is your publication.  It's the affirmation that you've created something or changed something.  You've made an edit.  You've created an alternate route of action.  Now, is you're team on board?
+Your stamp is your publication.  It's the affirmation that you've created something or changed something.  You've made an edit.  You've created an alternate route of action.  Now, is your team on board?
 
 In order to build a version control system for freehand design, we need a way to archive individual changes made to these designs every step of the way.  The Blooprint API gives us just that.  Every update made to freehand design, whether is be addition of deletion, the API enables us to track these changes and maintain a project.
-
-Blooprint is the means for the common person to have a public access point to a distributed version control system.
-
-The Blooprint API is the world's most cost-effective content generation platform for a global web of live handwriting.
-
-Simply, it gives the user a whiteboard design space with autosave and instantaneous editablility of hand-drawn work.
 
 You're probably wondering - "can't we already do that with our smartdevices?"  Well, sure - but the cost of every smart[device] is a lot of money just to be able to access a standard documentation system.  What if all you had to do to access this technology was **buy a marker**?  Hello, next-century public libraries!
 
