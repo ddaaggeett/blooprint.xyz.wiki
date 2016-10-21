@@ -1,6 +1,8 @@
-##Official [blooprint-api](https://github.com/ddaaggeett/blooprint-api) Documentation
+Obviously these docs need to be **detailed further**.  The links currently don't go anywhere.
 
- - Blooprint.[Stretch()](https://github.com/ddaaggeett/blooprint-api/commit/0cd4f4b02dc213120f0c366d096bf5f00e59f5be#diff-fc6aabd1488c871003a6c0b68481138b)
+Refer to [Blooprint.java](https://github.com/ddaaggeett/blooprint-api/blob/master/Blooprint.java) for details.
+
+ - Blooprint.[Stretch()](https://github.com/ddaaggeett/blooprint-api/wiki/Blooprint-API-Documentation)
  - Blooprint.[Bloop()]()
  - Blooprint.[Erase()]()
  - Blooprint.[Calibrate()]()
