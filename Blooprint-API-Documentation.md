@@ -1,8 +1,8 @@
 Obviously these docs need to be **detailed further**.  The links currently don't go anywhere.
 
-Refer to [Blooprint.java](https://github.com/ddaaggeett/blooprint-api/blob/master/Blooprint.java) for details.
+Refer to [Blooprint.java](https://github.com/blooprint/blooprint-api/blob/master/Blooprint.java) for details.
 
- - Blooprint.[Stretch()](https://github.com/ddaaggeett/blooprint.xyz/wiki/Stretch-Algorithm)
+ - Blooprint.[Stretch()]()
  - Blooprint.[Bloop()]()
  - Blooprint.[Erase()]()
  - Blooprint.[Calibrate()]()
