@@ -25,9 +25,4 @@ Refer to [Blooprint.java](https://github.com/blooprint/blooprint-api/blob/master
  - Blooprint.[getAreaOfInterestBorder()]()
  - Blooprint.[floodBorder()]()
  - Blooprint.[isMarker()]()
-
-###Variable descriptions
-- aax/aay - upper left user click calibration location of on sketch
-- bbx/bby - upper right
-- ccx/ccy - lower left
-- ddx/ddy - lower right
+ 
