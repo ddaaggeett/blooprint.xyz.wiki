@@ -1,4 +1,4 @@
--### `whiteSocket.stretch()`
+### `whiteSocket.stretch()`
 
 Usage: `[xOUT,yOUT] = stretch(xIN,yIN)`: xyIN coords are coords per input camera image (analogue), whereas xyOUT coords are relative to image the changes are being added to (the digital dopy).
 
