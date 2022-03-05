@@ -1,11 +1,17 @@
-### `whiteSocket.stretch()`
+#### [whitesocket](https://github.com/ddaaggeett/whiteSocket) documentation - analog handwriting i/o
 
-Usage: `[xOUT,yOUT] = stretch(xIN,yIN)`: xyIN coords are coords per input camera image (analogue), whereas xyOUT coords are relative to image the changes are being added to (the digital dopy).
+	git clone https://github.com/ddaaggeett/whiteSocket.git
+	cd whiteSocket
+	npm install
+	pip install opencv-contrib-python
 
-### `whiteSocket.write()`
+- `rethinkdb` - start database
+- `npm run server` - start server
+- `npm run web` - start web app
+- `npm start` - start native app
 
-Renders xyOUT pixels per `stretch()` as color-specified
+[deprecated](https://github.com/ddaaggeett/whiteSocket/tree/master/deprecated), deprecated [docs](deprecated.md)
 
-### `whiteSocket.erase()`
+#### Copyright: [Dave Daggett](https://ddaaggeett.github.io/ddaaggeett)
 
-Renders xyOUT pixels per `stretch()` output as white
+#### Licence: **[GPL-3.0](https://github.com/ddaaggeett/whiteSocket/blob/master/LICENSE)**
